@@ -1,0 +1,3 @@
+# Overleaf and local builds: compile main.tex with pdfLaTeX + BibTeX
+$pdf_mode = 1;
+@default_files = ("main.tex");

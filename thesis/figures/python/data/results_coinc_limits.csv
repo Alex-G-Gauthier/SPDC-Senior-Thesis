@@ -1,0 +1,7 @@
+set,triggers,observed,chance,g2,g2_err,eta95
+A_initial,40194,0,0.265,0.000,3.774,6.794e-05
+A_repeaked,30000,1,0.361,2.770,2.770,1.461e-04
+B_normal,120000,9,6.942,1.296,0.432,7.303e-05
+B_rotated,83845,4,5.227,0.765,0.383,4.683e-05
+B_removed,2500,0,0.123,0.000,8.130,1.149e-03
+combined_normal_minus_rotated,,,,3.178e-05,3.455e-05,8.863e-05

@@ -1,0 +1,22 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Light, an electromagnetic wave, is made up quantized force carrier called photons. The photons from a thermal and/or chemical source are called bunched, similar to the large randomly time separated groupings of cars entering and exiting a zone of heavy traffic. While photons from a laser are emitted as anti bunched, arriving like raindrops on a roof, individual but randomly separated in time thus knowing when one landed tells you nothing about the next~\cite{Glauber1963}. These two types of light sources are classical, and of course the quantum counterpart, Spontaneous parametric down-conversion (SPDC), breaks that rule of bunched and anti bunched light time intervals. In a crystal with a nonzero second order nonlinearity, a pump photon entering the crystal lattice occasionally splits into two lower energy photons, the signal and the idler respectively, which leave the crystal at the same instant in time~\cite{Couteau2018}. Detecting one give exact information about the other. That quantum mechanical property of SPDC is one of the foundations of quantum optics, where two correlated photons detected at the exact same time may lead into further research of entanglement (Spooky action at a distance)~\cite{Kwiat1999}.
+
+In the modern age of the 2020's, SPDC is now commonly an undergraduate experiment. A near-UV diode laser, a cut $\beta$-BBO crystal, and two single photon counting modules (SPCMs) are enough to show that light is made of individual wave packets called photons~\cite{Thorn2004} and later to violate a Bell inequality~\cite{DehlingerMitchell2002a}. Each of those two experiments start with a peak in the time correlation between the two detectors.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{setup.pdf}\\[2pt]
+  \includegraphics[width=\columnwidth]{setup_photo.pdf}
+  \caption{\textbf{Experimental Setup.} (a) Top view schematic (not to scale). The pump passes a variable neutral density filter (ND), two mirrors (M), a lens (L), and a horizontal polarizer (P$_\mathrm{H}$) before the $\beta$-BBO crystal. Light near 814~nm then crosses a bandpass filter (BP) set in cardboard, a dichroic mirror (DM) that sends leftover pump photons into the enclosure wall, and a vertical polarizer (P$_\mathrm{V}$). Fiber collimators (FC) on opposite sides of the cone feed two SPCMs, recorded on oscilloscope channels 1 and 3. A fabric divider separates enclosure 1, which holds everything through P$_\mathrm{V}$, from enclosure 2, which holds the collimators. Parts are listed in Table~\ref{tab:equipment}. (b) The table after data prior to installment of two enclosures}
+  \label{fig:setup}
+\end{figure}
+
+This senior thesis project is set out to reach that milestone of detected time correlated pairs of photons for the start of a near-new laboratory, the Quantum Optics Research Group (QORG) of Dr.\ Jonathan K.\ Daniel at California State University, San Bernardino. This project grew out of a request to inventory the group's lasers and crystals and draft a parts list for an SPDC experiment, and it is the first use of the SPCMs involved in this experiment. Our source (Fig.~\ref{fig:setup}) pumps a Type-I $\beta$-BBO crystal with a CW diode laser labeled 408~nm and records both detectors on a oscilloscope.
+
+Although we did not observe photon pairs, that outcomes and interpretations of the data collected bring to QORG just as much value. Rotation and removal of $\beta$-BBO show that the detected light is almost entirely not down-converted. Upper limits on the pair rate follow from 282\,241 recordings. Five specific causes, the most important of which is a pump laser choice, point directly to the fixes for those who follow suit. The same data also characterize the detectors and electronics that the next experiment will most likely reuse.
+
+\subsection*{Thesis Outline}
+\label{sec:organization}
+Section~\ref{sec:theory} summarizes the physics of SPDC and the two constraints that matter most here, crystal alignment and spectral filtering. Section~\ref{sec:methods} describes the apparatus, Sec.~\ref{sec:results} the results, and Sec.~\ref{sec:conclusion} the following path. Appendix~\ref{app:guide} is a practical guide for the next student(s) on this work.

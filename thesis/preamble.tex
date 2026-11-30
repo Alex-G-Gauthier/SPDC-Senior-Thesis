@@ -1,0 +1,29 @@
+% Keep this file limited to packages and reusable commands.
+% REVTeX controls page geometry, headings, captions, and headers. Avoid loading
+% geometry, caption, subcaption, titlesec, or fancyhdr unless the target journal
+% explicitly requires them.
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{braket}
+% Load hyperref last.
+% Larger, more prominent title
+\makeatletter
+\def\frontmatter@title@format{\LARGE\bfseries\centering\parskip\z@skip}
+\makeatother
+\raggedbottom
+% keep heading spacing natural; columns may end at slightly different heights
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+
+
+% Placeholder for the author's own lessons in the practical-guide appendix.
+\newcommand{\yours}[1]{\textbf{[TBD, author: #1]}}
+
+% Notation helpers.
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\avg}[1]{\left\langle #1 \right\rangle}

@@ -1,0 +1,30 @@
+% ========================================================================
+% FRONT-PAGE ASSEMBLY
+% Edit the four files in frontmatter/ instead of changing this file.
+% ========================================================================
+
+\input{frontmatter/settings.tex}
+
+\ifshowpreprint
+  \preprint{\PreprintID}
+\fi
+
+\input{frontmatter/title.tex}
+\input{frontmatter/authors.tex}
+
+\ifshowdate
+  \date{\PaperDate}
+\else
+  \date{}
+\fi
+
+\begin{abstract}
+  \input{frontmatter/abstract.tex}
+\end{abstract}
+
+\ifshowkeywords
+  \keywords{\PaperKeywords}
+\fi
+
+% Prints the full-width title, author byline, affiliations, date, and abstract.
+\maketitle

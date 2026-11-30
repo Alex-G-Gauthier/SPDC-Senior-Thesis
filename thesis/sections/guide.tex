@@ -1,0 +1,68 @@
+This appendix is for the next student(s) who builds or inherits an SPDC source in QORG, or in general at CSUSB. The most important advice comes first; do not expect professors, papers, or this appendix to hand you every answer, being spoonfed is not research not is it learning, that is simply memorization. Think critically about each step before you take it, consult with references, and msot importantly be patient. Patience will be your best friend in this experiment.
+
+\begin{center}
+\fbox{\parbox{0.93\columnwidth}{\small
+\textbf{If You Read Nothing Else}
+\begin{enumerate}
+  \item Do the first emission cone search with multimode fibers (50-100~$\mu$m core diameter) or a CCD/CMOS camera, not single mode fibers.
+  \item Before trusting any count rate, rotate the crystal by $90^\circ$. Counts that do not drop are not SPDC. For further confirmation remove the crystal entirely and watch the counts.
+  \item Use a single mode 405~nm pump laser with a high beam quality and give each detector arm its own filter centered on $2\lambda_p$. A small angle of even $\leq2^\circ$ will blue shift a spectral filter's CWL and FWHM.
+\end{enumerate}}}
+\end{center}
+
+\subsection{The Experiment Simply}
+
+A high energy pump photon interacts, through the Coulomb force, with the electrons of a $\chi^{(2)}$ crystal. This interaction lets the photon to be briefly ``pseudo absorbed'' into a virtual state and then ``pseudo emitted'' as two lower energy photons, the signal and the idler respectively. They both are born at the same instant. SPDC comes in three types (0, I, and II), set by the pump, signal, and idler polarizations. The pair can be degenerate or nondegenerate, as long as the crystal is phase matched for those wavelengths. You need at least two single photon counting modules to see coincidences, along with more advance optical equipment then demonstrated in this work in order to prove entanglement of signal--idler pairs. Almost all of the practical work is fighting light that is not SPDC, as well as detecting SPDC at all. Use the free resources (manufacturer alignment videos, application notes, and the tutorials cited in this thesis) so that you do not walk in circles. Natural next additions are half wave plates, more spectral filters, better polarizers, an interferometer incorporating polarizing beam splitters and/or non-polarizing beam splitters, and a third SPCM for heralded photon and quantum eraser experiments.
+
+\subsection{Safety}
+
+The 100~mW, 407~nm pump is a Class~3B laser, and violet light looks dimmer than it is to the human eye. Wear eyewear rated OD~4 or better at the pump wavelength (OD~6 or more for stronger or pulsed lasers). Never align a pulsed laser outside of CW mode, watch every reflection, keep your head well above beam height, and keep the door(s) closed. A UV/NIR viewing card is essential for the pump and the 780~nm alignment lasers, but it cannot show the SPDC cone due to lack of sensitivity as the pairs carry about a picowatt, millions of times too little for any viewing card. Anything you see on a card is pump or laser light, not pairs.
+
+SPCMs are fragile and expensive. In summer 2025, before this project, one in Dr. Martin Youngmin Kim's and Dr. Jonathan K. Daniels research group(s) was destroyed by a high voltage exposer, a loss of about \$10{,}000. \textbf{Never have any room light on while an SPCM is powered and exposed AND ensure voltages are correct.}
+
+\subsection{The Crystal}
+
+This project began with a 0.5\% magnesium-doped lithium niobate crystal as well as a anti-reflective coated periodically-poled lithium niobate crystal and moved to $\beta$-BBO. The old crystal could not be held at a repeatable focus, angle, or orientation, and the supplier gave no data on it in terms of internal cut angle and pump axis. In fact, bulk lithium niobate cannot be birefringently phase matched for degenerate down-conversion of a 408~nm pump. It produced two overlapping regions of raised counts on opposite sides of the pump, more than $2^\circ$ apart, which looked plausible for a SPDC emission cone, but could never be confirmed due to ambient room conditions. Use a crystal with a datasheet and a known optical axis mark, and build a repeatable stage first (a 3D printed mount may work) before searching for the correct axis and orientation. The simplification of an experiment helps, especially in earlier-stages that a undergraduate may face. Periodically poled crystals also need a temperature controlled oven to perform SPDC on.
+
+\subsection{Aligning The Fiber Collimators}
+
+Align the collimators first, and do it properly. Guessing that they were ``aligned enough'' wasted more time than anything else. First, send the fiber coupled 780~nm laser \emph{out} through each collimator and set $X$, $Y$, and focus $Z\theta^{(3)}$ while watching an infrared card. Second, install the detection fiber and connect the open end to a power meter (we designed, 3D printed, and used the 3D print to connect the PM fiber end to a free space power meter) and walk the free space 780~nm laser into it with $X$ and $Y$ only, leaving $Z$ alone. Single mode fiber is tunnel vision thus multimode fiber makes the first search far easier. Finding the suspected emission cone took many hours, patience, and an extra filter to reduce pump leakage. Peak the collimators only on counts that vanish when the crystal is rotated by $90^\circ$. In this project, peaking on total counts optimized the collimators on background light (Sec.~\ref{sec:results-origin}).
+
+\subsection{Time}
+
+Aligning the free space optics should take under three hours for a student with some alignment experience, and under one hour for an experienced one. The fiber collimators take the longest. Matching each collimator's $X$, $Y$, and focus to its fiber, and then finding the cone may take up to 3 hours alone. For the emission cone, a CCD or CMOS camera that images the cone, or a first search with 50--100~$\mu$m multimode fibers, shortens this step the most.
+
+\subsection{Stray Light}
+
+Computers, the oscilloscope screen, phones, small LEDs on outlets, alarms, powers strips, the door seal and vent, and scattered pump all produced counts. A black fabric enclosure made a night and day difference, bringing the background below about 100~counts/s which is the manufacture specification. Seal the door, cover every light, and measure background without SPDC permitted, not only with the laser off.
+
+\subsection{Data}
+
+Automate data collection and plotting, it saves enormous time especially with an experiment that requires a lot of data. Our Python script drives the oscilloscope over USB through PyVISA and the Keysight IO Libraries, writes one compressed file per trigger plus a table of pulse times, and needs about 13~kB per record (roughly 4~GB for this thesis). The oscilloscope samples fastest on channels 1 and 3, but long records (up to 8 million points) took 5--20 minutes each to export. Record every setting and the singles rates with every file. The analysis and figure scripts, the data behind every figure, and this thesis's source are on the author's GitHub (\url{https://github.com/Alex-G-Gauthier/SPDC-Senior-Thesis}).
+
+\subsection{Advisors}
+
+Your Principal Investigator is key for strong direction and equipment access, the department Technician for tools and lab access and further advising, and the Administrative Support Coordinator (Maureen) for lab access. The setup described here was taken down after this project, so Table~\ref{tab:equipment} and Fig.~\ref{fig:setup} are the record of how it was built.
+
+\subsection{Purchases}
+
+If we started over tomorrow with the same budget, we would buy multimode fibers with 50-100~$\mu$m cores and a good single mode 405~nm laser first. Prices are rough 2026 list prices, for planning only.
+\begin{itemize}
+  \item Two 50~$\mu$m multimode fiber patch cables for the first cone search, about \$50--200 each.
+  \item A high quality single mode 405~nm laser with a specified wavelength, about \$1{,}000 and up, rising with power.
+  \item One bandpass filter per arm, centered on twice the pump wavelength, about \$200 each (the FBH810-10 is \$194). Add a shortpass filter in front of the crystal and a proper pump block or beam dump.
+  \item A NIR CMOS camera to image the emission cone, a few hundred dollars.
+  \item Regulated 5~V supplies for the SPCMs, checked with a meter at the detector, tens of dollars, and cheap insurance for a \$10{,}000 detector.
+  \item A spectrometer calibration that includes the 404.66~nm mercury line, next to the pump, free.
+\end{itemize}
+
+\subsection{Day One Checklist}
+
+\begin{itemize}
+  \item Laser safety training, OD~4+ eyewear, and an IR/UV card.
+  \item No room lights while any SPCM is powered and exposed.
+  \item Crystal datasheet in hand and a repeatable mount built.
+  \item Collimators aligned with the 780~nm lasers before any search.
+  \item The cone angle predicted for your pump (\texttt{bbo.py} in the figure scripts).
+  \item Data collection automated with every setting recorded.
+\end{itemize}
