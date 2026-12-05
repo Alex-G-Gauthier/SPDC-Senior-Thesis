@@ -13,18 +13,18 @@ diagnoses why. The full text is in [`Senior_Thesis.pdf`](Senior_Thesis.pdf).
 | Folder | Contents |
 |---|---|
 | `Senior_Thesis.pdf` | Senior Thesis Lab Report Paper |
-| `thesis/` | LaTeX source (REVTeX 4.2). Compile `main.tex` with pdfLaTeX + BibTeX, or upload the folder to Overleaf |
-| `thesis/figures/python/` | One Python script per figure, plus `make_all.py` to rebuild them all |
-| `thesis/figures/python/data/` | CSV data  |
-| `acquisition/` | `spdc_capture.py`: Controlled the Keysight DSO6104A over USB (PyVISA) and saves one record per trigger with `analyze_g2.py`: quick second order cross-correlation function check |
-| `analysis/` | Detector pulse and statistics from the raw records (`extract_pulses.py`, `stats_*.py`, `wave_analysis.py`) and their JSON results |
+| `Figures/` | Figures used in `Senior_Thesis.pdf`. |
+| `Figures/python/` | One Python script per figure, plus `make_all.py` to rebuild them all |
+| `Figures/python/data/` | CSV data |
+| `Acquisition/` | `spdc_capture.py`: Controlled the Keysight DSO6104A over USB (PyVISA) and saves one record per trigger with `analyze_g2.py`: quick second order cross-correlation function check |
+| `Analysis/` | Detector pulse and statistics from the raw records (`extract_pulses.py`, `stats_*.py`, `wave_analysis.py`) and their JSON results |
 
 The raw oscilloscope records (about 4 GB) are not included, available from the authors on request.
 
 ## Rebuilding The Figures
 
 ```
-cd thesis/figures/python
+cd Figures/python
 pip install numpy scipy matplotlib
 python make_all.py
 ```
