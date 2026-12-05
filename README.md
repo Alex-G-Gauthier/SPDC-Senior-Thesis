@@ -6,14 +6,14 @@ Authors: Alex G. Gauthier and Matthew Lua.
 We built a Type-I spontaneous parametric down-conversion (SPDC) source with a diode pumped
 β-barium borate crystal and searched for signal–idler coincidences with two single photon
 counting modules and an oscilloscope. No pairs were detected, the thesis sets upper limits and
-diagnoses why. The full text is in [`Senior_Thesis.pdf`](Senior_Thesis.pdf).
+diagnoses why. The full text is in [`Senior_Thesis_AGG.pdf`](Senior_Thesis_AGG.pdf).
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `Senior_Thesis.pdf` | Senior Thesis Lab Report Paper |
-| `Figures/` | Figures used in `Senior_Thesis.pdf`. |
+| `Senior_Thesis_AGG.pdf` | Senior Thesis Lab Report Paper |
+| `Figures/` | Figures used in `Senior_Thesis_AGG.pdf`. |
 | `Figures/python/` | One Python script per figure, plus `make_all.py` to rebuild them all |
 | `Figures/python/data/` | CSV data |
 | `Acquisition/` | `spdc_capture.py`: Controlled the Keysight DSO6104A over USB (PyVISA) and saves one record per trigger with `analyze_g2.py`: quick second order cross-correlation function check |
