@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Diagnosing a Null Result in Type-I Spontaneous Parametric Down-Conversion in beta-BBO"
+authors:
+  - family-names: "Gauthier"
+    given-names: "Alex G."
+  - family-names: "Lua"
+    given-names: "Matthew"
+type: dataset
+repository-code: "https://github.com/Alex-G-Gauthier/SPDC-Senior-Thesis"
+date-released: "2026-12-05"
